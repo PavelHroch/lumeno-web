@@ -44,6 +44,9 @@ body.menu-open .overlay a{opacity:1;transform:none}
 .btn:hover{background:var(--smrk2);transform:translateY(-2px);box-shadow:0 12px 30px -14px rgba(34,55,43,.45)}
 .btn.gold{background:var(--zlato)}.btn.gold:hover{background:#b78d55}
 .micro{font-size:14px;color:var(--kamen);margin-top:14px}
+.zbadge{display:inline-flex;align-items:center;gap:10px;margin-bottom:30px;padding:9px 18px;border:1px solid var(--hair);border-radius:99px;background:rgba(255,255,255,.6);font-size:13.5px;font-weight:500;color:#454b46;letter-spacing:.02em}
+.zbadge .zdot{width:7px;height:7px;border-radius:50%;background:var(--zlato);flex:none}
+.zbadge strong{font-weight:700;color:var(--smrk);letter-spacing:.06em}
 
 /* ---------- Sekce ---------- */
 section{padding:84px 0}
